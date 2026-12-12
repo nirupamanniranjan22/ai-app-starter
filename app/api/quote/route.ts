@@ -8,9 +8,9 @@ import {
 import { GEMINI_MODEL } from "@/lib/model";
 
 /**
- * POST /api/joke
+ * POST /api/quote
  *
- * Asks Gemini for one short joke about AI or robots: a fun way to check the
+ * Asks Gemini for one short, original travel quote: a fun way to check the
  * connection from the landing page. POST, so it only runs when someone
  * clicks the button (never on prefetch or at build time).
  */
@@ -23,11 +23,11 @@ export async function POST() {
     const { text } = await generateText({
       model: google(GEMINI_MODEL),
       system:
-        "You are a friendly comedian. Reply with one short, clean, family-friendly joke about AI or robots. Pick a different angle each time. Two sentences at most. No preamble.",
-      prompt: "Tell me a joke.",
+        "You write short, uplifting, family-friendly quotes about travel and discovery. Reply with one original quote, two sentences at most. Pick a different angle each time. Do not attribute it to anyone or present it as a real person's words. No quotation marks and no preamble.",
+      prompt: "Tell me a quote.",
       maxOutputTokens: 120,
     });
-    return Response.json({ joke: text.trim(), model: GEMINI_MODEL });
+    return Response.json({ quote: text.trim(), model: GEMINI_MODEL });
   } catch (error) {
     return Response.json(
       { error: describeGeminiError(error) },
