@@ -1,0 +1,80 @@
+{
+  "title": "Our Agumbe trip",
+  "dates": "Wednesday 7 to Friday 9 July 2027",
+  "summary": "Three gentle days from Bangalore, staying in Sringeri, with a short outing to Agumbe.",
+  "rainRule": "If there is a red alert for rain, we postpone. No waterfalls, forts or hill climbs, and no driving on Agumbe Ghat.",
+  "days": [
+    {
+      "id": "tue",
+      "label": "Tue 6",
+      "title": "Travel to Shivamogga",
+      "stops": [
+        { "time": "Afternoon", "title": "Train from Bangalore", "details": "The 15:00 train. Carry snacks, water and the toddler's things in one small bag.", "kind": "travel", "travelMinutes": 240, "checkFirst": "Train times may change by July 2027." },
+        { "time": "Evening", "title": "Hot dinner and sleep", "details": "Vegetarian dinner near the hotel in Shivamogga, then an early night.", "kind": "meal", "indoors": true, "checkFirst": "The hotel is not booked yet." }
+      ]
+    },
+    {
+      "id": "wed",
+      "label": "Wed 7",
+      "title": "Museum, then to Sringeri",
+      "stops": [
+        { "time": "Morning", "title": "Shivappa Nayaka Palace museum", "details": "A short look around the old palace and its collection, about 45 minutes.", "kind": "visit", "indoors": true, "steps": "We don't know about steps yet. Ask when you call.", "guide": "Ask at the museum if a guide is free.", "checkFirst": "Sources disagree about the opening hours and the weekly closing day. Call first." },
+        { "time": "Late morning", "title": "Drive to Sringeri", "details": "By car with a driver, through Thirthahalli.", "kind": "travel", "travelMinutes": 180, "isEstimate": true },
+        { "time": "Lunch", "title": "Hot vegetarian lunch", "details": "Stop in Thirthahalli, on the way.", "kind": "meal", "indoors": true },
+        { "time": "Afternoon", "title": "Check in and rest", "details": "Nap time for everyone.", "kind": "rest", "indoors": true, "checkFirst": "The hotel is not booked yet. Ask for a ground-floor room or a lift." },
+        { "time": "Evening", "title": "Sharadamba Temple", "details": "The main aarti is at 7:30 pm. Go earlier if the toddler is tired.", "kind": "visit", "steps": "Expect some steps and wet stone.", "checkFirst": "Temple timings can change. Check before going." },
+        { "time": "Dinner", "title": "Hot vegetarian dinner", "details": "Idli, dosa or a rice meal near the temple.", "kind": "meal", "indoors": true }
+      ]
+    },
+    {
+      "id": "thu",
+      "label": "Thu 8",
+      "title": "Temples, then misty Agumbe",
+      "stops": [
+        { "time": "Morning", "title": "Vidyashankara Temple", "details": "A historic stone temple known for its 12 zodiac pillars. Take it slowly.", "kind": "visit", "steps": "Expect some steps and wet stone.", "guide": "Arrange a guide in June through the temple office or hotel.", "checkFirst": "The temple usually closes from 2 to 4 pm." },
+        { "time": "Lunch", "title": "Free temple meal", "details": "A hot vegetarian meal, served from roughly 12 to 2 pm.", "kind": "meal", "indoors": true, "checkFirst": "Ask at the temple for that day's meal times." },
+        { "time": "Afternoon", "title": "Nap", "details": "Rest at the hotel until the rain eases.", "kind": "rest", "indoors": true },
+        { "time": "Late afternoon", "title": "Drive to Agumbe and back", "details": "Only if the rain eases. Enjoy the village and the mist from the car, and be back before dark. The time shown is each way.", "kind": "travel", "travelMinutes": 60, "isEstimate": true, "checkFirst": "Check the road and weather before leaving." },
+        { "time": "Dinner", "title": "Hot vegetarian dinner", "details": "Back in Sringeri, then an early night.", "kind": "meal", "indoors": true }
+      ]
+    },
+    {
+      "id": "fri",
+      "label": "Fri 9",
+      "title": "A poet's house, then back",
+      "stops": [
+        { "time": "Morning", "title": "Drive to Kuppali", "details": "Check out of the hotel and leave after breakfast.", "kind": "travel", "travelMinutes": 75, "isEstimate": true },
+        { "time": "Late morning", "title": "Kavimane, Kuvempu's family home", "details": "The poet's traditional Malnad house, now a museum.", "kind": "visit", "indoors": true, "steps": "Stay downstairs if the stairs look steep.", "guide": "Ask at the entrance if a guide is free.", "checkFirst": "Reported open every day, 9:00 am to 6:30 pm. Check before going." },
+        { "time": "Lunch", "title": "Hot vegetarian lunch", "details": "Stop in Thirthahalli.", "kind": "meal", "indoors": true },
+        { "time": "Afternoon", "title": "Back in Shivamogga", "details": "Arrive by about 3:30 pm, then rest and sleep here.", "kind": "rest", "indoors": true, "checkFirst": "The hotel is not booked yet." }
+      ]
+    },
+    {
+      "id": "sat",
+      "label": "Sat 10",
+      "title": "Home to Bangalore",
+      "stops": [
+        { "time": "Morning", "title": "Train or car home", "details": "Take a later morning train if there is one. If not, go by car. The time shown is by car, with breaks.", "kind": "travel", "travelMinutes": 420, "isEstimate": true, "checkFirst": "This is not decided yet." }
+      ]
+    }
+  ],
+  "todo": [
+    { "id": "hotel", "text": "Early 2027: book Sringeri hotel with ground-floor room or lift, hot water, power backup, hot vegetarian dinner and free cancellation" },
+    { "id": "train", "text": "About 7 May: book train tickets" },
+    { "id": "car", "text": "June: book car, driver and child seat" },
+    { "id": "guide", "text": "June: arrange a temple guide and ask about a wheelchair" },
+    { "id": "museum", "text": "Week before: call the museum about opening hours" },
+    { "id": "weather", "text": "Week before: check weather and roads" }
+  ],
+  "packing": [
+    { "id": "medicines", "text": "Regular medicines and prescriptions" },
+    { "id": "sandals", "text": "Non-slip sandals" },
+    { "id": "raincoats", "text": "Raincoats and umbrellas" },
+    { "id": "temple-clothes", "text": "Modest clothes for the temples" },
+    { "id": "carrier", "text": "Toddler carrier" },
+    { "id": "toddler-bag", "text": "Toddler snacks and spare clothes" },
+    { "id": "repellent", "text": "Mosquito repellent" },
+    { "id": "torch", "text": "Torch and towels" },
+    { "id": "cash", "text": "ID cards and cash" }
+  ]
+}

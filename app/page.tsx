@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { SafetyTipButton } from "@/components/safety-tip-button";
 import { Rangoli } from "@/components/rangoli";
 
@@ -9,6 +10,14 @@ type ChangelogEntry = {
 
 // Newest first. Add an entry here each time you finish a milestone.
 const changelog: ChangelogEntry[] = [
+  {
+    milestone: "M1",
+    title: "Agumbe family trip",
+    changes: [
+      "Day-by-day trip page in large text, at /agumbe",
+      "Packing and to-do lists that remember ticks on each phone",
+    ],
+  },
   {
     milestone: "M0",
     title: "Placeholder app live",
@@ -45,6 +54,15 @@ export default function Home() {
         </p>
         <p className="mt-10 inline-block rounded-full border border-white/25 bg-white/10 px-5 py-2 text-sm backdrop-blur-sm">
           Coming soon: your trip planner
+        </p>
+
+        <p className="mt-8">
+          <Link
+            href="/agumbe"
+            className="inline-block rounded-full border border-amber-300 px-6 py-2.5 font-semibold text-amber-200 transition hover:bg-amber-300/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200"
+          >
+            Open our Agumbe trip
+          </Link>
         </p>
 
         <SafetyTipButton />
