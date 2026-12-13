@@ -11,6 +11,11 @@ type ChangelogEntry = {
 // Newest first. Add an entry here each time you finish a milestone.
 const changelog: ChangelogEntry[] = [
   {
+    milestone: "M2",
+    title: "Trip chat",
+    changes: ["Ask questions beside the Agumbe itinerary, answered from our plan"],
+  },
+  {
     milestone: "M1",
     title: "Agumbe family trip",
     changes: [

@@ -109,8 +109,9 @@ ai-app-starter/
 │   ├── layout.tsx            # Shared HTML shell, fonts and page title
 │   ├── globals.css           # Tailwind CSS setup and colours
 │   └── api/
-│       ├── health/route.ts   # GET /api/health: checks your Gemini key (server only)
-│       └── safety-tip/route.ts # POST /api/safety-tip: asks Gemini for a safety tip (server only)
+│       ├── health/route.ts       # GET /api/health: checks your Gemini key (server only)
+│       ├── safety-tip/route.ts   # POST /api/safety-tip: asks Gemini for a safety tip (server only)
+│       └── trip-chat/route.ts    # POST /api/trip-chat: streams answers about the trip (server only)
 ├── components/
 │   ├── safety-tip-button.tsx # "Give me a safety tip" button (runs in the browser)
 │   └── rangoli.tsx           # Decorative rangoli art for the landing page

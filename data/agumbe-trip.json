@@ -76,7 +76,7 @@
           "kind": "visit",
           "indoors": true,
           "walking": "little",
-          "steps": "We don't know about steps yet. Ask when you call.",
+          "steps": "We don't know if there are any steps. Ask when you call.",
           "guide": "Ask when you call if a guide is available.",
           "checkFirst": "Sources disagree about the opening hours and the weekly closing day. Call first."
         },
@@ -147,7 +147,7 @@
           "kind": "visit",
           "indoors": true,
           "walking": "little",
-          "steps": "We don't know about steps yet. Ask when you call.",
+          "steps": "We don't know if there are any steps. Ask when you call.",
           "guide": "Ask when you call if a guide is available.",
           "checkFirst": "Sources disagree about the opening hours and the weekly closing day. Call first."
         },
