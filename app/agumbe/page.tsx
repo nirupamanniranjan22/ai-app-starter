@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { TripChecklist } from "@/components/trip-checklist";
 import { TripDays } from "@/components/trip-days";
+import { TripTips } from "@/components/trip-tips";
 import { trip } from "@/lib/trip";
 
 export const metadata: Metadata = {
@@ -34,6 +35,7 @@ export default function AgumbePage() {
         </p>
 
         <TripDays days={trip.days} />
+        <TripTips tips={trip.tips} />
         <TripChecklist title="Packing list" items={trip.packing} />
         <TripChecklist title="To do before we go" items={trip.todo} />
 

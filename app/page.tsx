@@ -16,6 +16,7 @@ const changelog: ChangelogEntry[] = [
     changes: [
       "Day-by-day trip page in large text, at /agumbe",
       "Packing and to-do lists that remember ticks on each phone",
+      "\"It's pouring\" button with a dry plan for every day, plus monsoon tips",
     ],
   },
   {
